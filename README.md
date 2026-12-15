@@ -34,6 +34,13 @@ Maintained by [MiloPrep](https://www.miloprep.com/cfa) under the MIT License.
 
 ---
 
+## Free Printable Formula & BA II Plus PDF (No Sign-Up)
+
+- **[CFA Level I Master Formula & BA II Plus Cheat Sheet (4-Page PDF)](https://www.miloprep.com/downloads/reference-sheets/cfa-level-1-formula-sheet.pdf)** — 14 verified Level I equations, complete TI BA II Plus TVM/CF/NPV/IRR/ICONV keystroke table, all 10 official topic weights, and 3 exam-style formula trap checks.
+- **Interactive Web Formula Reference:** [miloprep.com/cfa/level-1/formula-sheet](https://www.miloprep.com/cfa/level-1/formula-sheet)
+
+---
+
 ## Free MiloPrep CFA Guides & Practice
 
 - **CFA Main Hub & Blueprints:** [miloprep.com/cfa](https://www.miloprep.com/cfa) · [Blueprints](https://www.miloprep.com/cfa/blueprints) · [Exam Format](https://www.miloprep.com/cfa/exam-format)
